@@ -922,3 +922,32 @@ a { color: inherit; }
   .skills-showcase { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .cube-stage { min-height: 190px; }
 }
+
+/* Instagram profile button */
+.contact .social-links .instagram-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 11px;
+  min-height: 48px;
+  padding: 0 17px 0 12px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: linear-gradient(#101117, #101117) padding-box,
+    linear-gradient(120deg, #f9ce34, #ee2a7b 48%, #6228d7) border-box;
+  color: #fff;
+  font-size: .86rem;
+  font-weight: 650;
+  text-decoration: none;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.contact .social-links .instagram-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px #d72c7b38;
+}
+.instagram-link img { width: 25px; height: 25px; object-fit: contain; }
+.instagram-link span:nth-child(2) { display: grid; gap: 1px; }
+.instagram-link span b { color: #a5aab6; font-size: .73rem; font-weight: 500; }
+.instagram-link .instagram-arrow { margin-left: 8px; color: #f06c9d; font-size: 1rem; }
+.contact .social-links .instagram-link:focus-visible { outline: 2px solid #f06c9d; outline-offset: 3px; }

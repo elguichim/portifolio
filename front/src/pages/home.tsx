@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import './index.css'
 import whatsapp from '../assets/icones/WhatsApp.png'
+import instagram from '../assets/icones/Instagram.png'
 
 const siteUrl = 'https://elghub.com.br'
 const linkedinUrl = 'https://www.linkedin.com/in/elquechim-de-sousa-202a67217'
@@ -90,7 +91,7 @@ function Home() {
       <section className="contact section-wrap" id="contact">
         <p className="eyebrow">04 / Contato</p><h2>Vamos conversar?</h2><p className="contact-lede">Estou aberto a oportunidades e projetos de desenvolvimento. Entre em contato pelo WhatsApp ou LinkedIn.</p>
         <a className="button button-primary" href="https://wa.me/5562993976071" target="_blank" rel="noreferrer">Fale comigo <img src={whatsapp} alt="" /></a>
-        <div className="social-links"><a href={linkedinUrl} target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+        <div className="social-links"><a href={linkedinUrl} target="_blank" rel="noreferrer">LinkedIn ↗</a><a className="instagram-link" href="https://www.instagram.com/elg_dev" target="_blank" rel="noreferrer" aria-label="Acompanhe elg_dev no Instagram"><img src={instagram} alt="" /><span>Instagram <b>@elg_dev</b></span><span className="instagram-arrow" aria-hidden="true">↗</span></a></div>
       </section>
     </main>
     <footer className="footer"><a className="logo" href={siteUrl} target="_blank" rel="noreferrer">ELG HUB ↗</a><p>© {new Date().getFullYear()} · elghub.com.br</p></footer>
